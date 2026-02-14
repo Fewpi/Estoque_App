@@ -1,0 +1,20 @@
+[theme]
+primaryColor = "#2E7D32" # Verde Esmeralda (Dinheiro/Sucesso)
+backgroundColor = "#FAFAFA" # Branco levemente off-white (descansa a vista)
+secondaryBackgroundColor = "#E8F5E9" # Sidebar num verde muito clarinho
+textColor = "#1B1B1B" # Texto Preto Sólido
+font = "sans serif"
+
+[client]
+showErrorDetails = false
+toolbarMode = "viewer"
+
+[server]
+runOnSave = true # Atualiza o app assim que você salva o código (bom pra você)
+headless = true
+
+[browser]
+gatherUsageStats = false # Para de enviar dados para o Streamlit (privacidade)
+
+[ui]
+hideTopBar = true # Esconde aquela barra superior "Running..." (deixa mais limpo)
